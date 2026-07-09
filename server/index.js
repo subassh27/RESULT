@@ -7,7 +7,7 @@ const sample = {
   name: 'SHAKKTHI PRIYAN K L',
   degree: 'Bachelor of Technology',
   branch: 'Electronics and Communication Engineering',
-  publish_date: '24/01/2026',
+  publish_date: '09/07/2026',
   courses: [
     { name: 'Transforms and its Applications', type: 'Theory', credit: 4, semester: 'II', grade: 'E', gradepoint: '5.00', result: 'PASS' },
     { name: 'Chemistry for Engineering Applications', type: 'Laboratory Integrated Theory', credit: 4, semester: 'II', grade: 'E', gradepoint: '5.00', result: 'PASS' },
@@ -15,7 +15,7 @@ const sample = {
     { name: 'Circuit and Network Analysis', type: 'Theory', credit: 4, semester: 'II', grade: 'E', gradepoint: '5.00', result: 'PASS' },
     { name: 'Electron Devices Laboratory', type: 'Laboratory', credit: 1, semester: 'II', grade: 'D', gradepoint: '6.00', result: 'PASS' },
     { name: 'Basic Electrical & Instrumentation Engineering', type: 'Laboratory Integrated Theory', credit: 3, semester: 'II', grade: 'E', gradepoint: '5.00', result: 'PASS' },
-    { name: 'Universal Human Values', type: 'Theory', credit: 2, semester: 'II', grade: 'D', gradepoint: '6.00', result: 'PASS' }
+    { name: 'Universal Human Values', type: 'Theory', credit: 2, semester: 'II', grade: 'C', gradepoint: '7.00', result: 'PASS' }
   ]
 }
 

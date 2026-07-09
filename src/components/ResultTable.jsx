@@ -6,24 +6,24 @@ export default function ResultTable({ data }) {
     <div className="result-card">
       <div className="result-header-top">
         <img src={logo} alt="Crescent logo" className="result-logo" />
-        <div className="result-top-details">
-          <div className="detail-item">
-            <span className="detail-label">RRN NO.</span>
-            <span className="detail-value">{data.rrn}</span>
-          </div>
-          <div className="detail-item">
-            <span className="detail-label">STUDENT NAME</span>
-            <span className="detail-value">{data.name}</span>
-          </div>
-          <div className="detail-item">
-            <span className="detail-label">DEGREE</span>
-            <span className="detail-value">{data.degree}</span>
-          </div>
-          <div className="detail-item">
-            <span className="detail-label">BRANCH</span>
-            <span className="detail-value">{data.branch}</span>
-          </div>
-        </div>
+        <table className="student-details-table">
+          <tbody>
+            <tr>
+              <td><span className="detail-label">RRN No. : </span><span className="detail-value">{data.rrn}</span></td>
+              <td><span className="detail-label">Degree : </span><span className="detail-value">{data.degree}</span></td>
+            </tr>
+            <tr>
+              <td>
+                <div className="detail-label">Student Name :</div>
+                <div className="detail-value">{data.name}</div>
+              </td>
+              <td>
+                <div className="detail-label">Branch :</div>
+                <div className="detail-value">{data.branch}</div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
       </div>
 
       <table className="result-table">
@@ -53,7 +53,9 @@ export default function ResultTable({ data }) {
         </tbody>
       </table>
 
-      <div style={{marginTop:12,fontSize:13,color:'#333'}}>Publish Date : {data.publish_date || '-'}</div>
+      <div className="footer-text">
+        Designed and Developed By: <span className="blue-text">MasterSoft</span> Copyright © 2022. All Rights Reserved.
+      </div>
     </div>
   )
 }

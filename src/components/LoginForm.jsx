@@ -29,11 +29,9 @@ export default function LoginForm({ onResult }) {
     ctx.clearRect(0,0,canvas.width,canvas.height)
     ctx.fillStyle = '#fff'
     ctx.fillRect(0,0,canvas.width,canvas.height)
-    ctx.font = 'italic 24px Georgia'
-    ctx.fillStyle = '#1a8f43'
-    ctx.setTransform(1, 0.1, -0.1, 1, 0, 0)
-    ctx.fillText(captchaText, 10, 24)
-    ctx.setTransform(1,0,0,1,0,0)
+    ctx.font = 'italic 24px Arial'
+    ctx.fillStyle = '#00b300'
+    ctx.fillText(captchaText, 10, 26)
   },[captchaText])
 
   async function handleSubmit(e) {
@@ -71,16 +69,15 @@ export default function LoginForm({ onResult }) {
 
         <label>Captcha</label>
         <input value={captcha} onChange={e=>setCaptcha(e.target.value)} placeholder="Enter Captcha" />
-        <div style={{marginTop:8,display:'flex',alignItems:'center',gap:12}}>
-          <canvas ref={canvasRef} style={{border:'1px solid #eee',borderRadius:4}} />
-          <button type="button" className="btn" onClick={()=>generateCaptcha()}>Refresh</button>
+        <div style={{marginTop:8,display:'flex',alignItems:'center'}}>
+          <canvas ref={canvasRef} style={{background:'#fff'}} />
         </div>
 
         {error && <div className="error">{error}</div>}
 
         <div className="actions">
           <button type="submit" className="btn primary" disabled={loading}>{loading? 'Loading...':'Show Result'}</button>
-          <button type="button" className="btn" onClick={()=>{setRrn(''); setDob(''); setCaptcha(''); onResult(null)}}>Cancel</button>
+          <button type="button" className="btn danger" onClick={()=>{setRrn(''); setDob(''); setCaptcha(''); onResult(null)}}>Cancel</button>
         </div>
       </form>
     </div>
